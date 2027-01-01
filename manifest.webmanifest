@@ -1,0 +1,12 @@
+{
+  "name": "ماجرای قلعه ضربالو",
+  "short_name": "قلعه ضربالو",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#34215e",
+  "theme_color": "#34215e",
+  "description": "بازی داستانی آموزش جدول ضرب برای کودکان"
+}
